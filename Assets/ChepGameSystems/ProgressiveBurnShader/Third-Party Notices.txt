@@ -1,0 +1,21 @@
+Some resources used in the plugin are borrowed. Below is information about the assets, their authors and licenses.
+
+______________________________________________________
+Models
+______________________________________________________
+Wood Log -- "Dry log" by "carlosjorgereis" -- https://opengameart.org/content/dry-log -- License: Creative Commons 0
+______________________________________________________
+
+______________________________________________________
+Textures
+______________________________________________________
+Ash -- "Volcanic Ash 001" by "Katsukagi" -- https://3dtextures.me/2018/12/21/volcanic-ash-001/ -- License: Creative Commons 0
+Burnt Wood -- "Burnt Wood 001" by "Katsukagi" -- https://3dtextures.me/2018/01/20/burnt-wood-001/ -- License: Creative Commons 0
+Wood -- "Bark 001" by "CC0 Textures" -- https://cc0-textures.com/t/cc0t-bark-001 -- License: Creative Commons 0
+______________________________________________________
+
+______________________________________________________
+Shaders - HLSL
+______________________________________________________
+SimpleNoise3D - "SimplexNoise3D" by "JimmyCushnie" -- https://github.com/JimmyCushnie/Noisy-Nodes -- License: WTFPL
+Voronoi3D - "Unity-Shadergraph-3D-Voronoi" by "Invertex" -- https://github.com/Invertex/Unity-Shadergraph-3D-Voronoi -- License: CC0 1.0 Universal
